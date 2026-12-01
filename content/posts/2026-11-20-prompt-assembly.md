@@ -13,7 +13,7 @@ tags:
   - Agent
 draft: false
 notionId: 426df5c0-26f4-8008-bf90-fc6ce885b63c
-notionSyncedAt: 2026-11-28T06:02:06.025Z
+notionSyncedAt: 2026-12-01T05:50:54.023Z
 ---
 
 > _Prompt 不是写死的字符串，也不是把召回结果直接拼进去。Harness 必须先选择，再装箱，最后才组装。_
@@ -123,7 +123,7 @@ RecallResult（S12 已召回）
 
 S14 管「对话历史太长怎么腾地方」；本章管「记忆候选哪些准进系统提示、十类片段怎么抢总预算」。
 
-![prompt-assembly.svg](images/blog/2026-11-20-prompt-assembly/img-64561344ff.svg)
+![prompt-assembly.svg](images/blog/2026-11-20-prompt-assembly/img-e96f1627d8.svg)
 
 ---
 
